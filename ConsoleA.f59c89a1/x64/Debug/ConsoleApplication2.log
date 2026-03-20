@@ -1,0 +1,6 @@
+﻿cl : command line  warning D9002: ignoring unknown option '-Xclang'
+cl : command line  warning D9002: ignoring unknown option '-fopenmp'
+  ConsoleApplication2.cpp
+C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\ConsoleApplication2.cpp(65,17): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\ConsoleApplication2.cpp(122,13): warning C4849: OpenMP 'collapse' clause ignored in 'parallel for' directive
+  ConsoleApplication2.vcxproj -> C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\x64\Debug\ConsoleApplication2.exe
