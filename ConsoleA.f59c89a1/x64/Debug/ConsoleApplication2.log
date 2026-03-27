@@ -1,6 +1,8 @@
 ﻿cl : command line  warning D9002: ignoring unknown option '-Xclang'
 cl : command line  warning D9002: ignoring unknown option '-fopenmp'
   ConsoleApplication2.cpp
-C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\ConsoleApplication2.cpp(65,17): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
-C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\ConsoleApplication2.cpp(122,13): warning C4849: OpenMP 'collapse' clause ignored in 'parallel for' directive
-  ConsoleApplication2.vcxproj -> C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\x64\Debug\ConsoleApplication2.exe
+C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\ConsoleApplication2.cpp(76,17): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\ConsoleApplication2.cpp(117,13): error C7660: 'task': requires '-openmp:llvm' command line option(s)
+C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\ConsoleApplication2.cpp(122,13): error C7660: 'task': requires '-openmp:llvm' command line option(s)
+C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\ConsoleApplication2.cpp(127,13): error C7660: 'taskwait': requires '-openmp:llvm' command line option(s)
+C:\Users\ADMIN\Desktop\proect1\ConsoleApplication2\ConsoleApplication2.cpp(156,13): warning C4849: OpenMP 'collapse' clause ignored in 'parallel for' directive
